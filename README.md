@@ -463,3 +463,5 @@ This project is released under the [Apache 2.0 license](LICENSE).
 - 上游：open-mmlab/mmdetection（未归档，实质停更（末次提交 2024-08））
 - 许可：Apache-2.0（归外，可按许可对外服务）
 - 保存定位：架构深读素材；持续跟踪上游演进
+- 保存价值：CV 检测框架集大成样本：模块化检测组件设计参照
+- 利用方案：深读（模块化设计）；归外可服务化（检测 MCP 候选）；考题已提炼
