@@ -465,3 +465,9 @@ This project is released under the [Apache 2.0 license](LICENSE).
 - 保存定位：架构深读素材；按已定格上游口径研究（上游实质停更）
 - 保存价值：CV 检测框架集大成样本：模块化检测组件设计参照
 - 利用方案：深读（模块化设计）；归外可服务化（检测 MCP 候选）；考题已提炼
+
+
+## Preservation note
+
+This repository is a preservation fork of open-mmlab/mmdetection. The upstream project has seen no updates since August 2024 and is no longer actively maintained; This fork keeps the code
+publicly accessible for study and reference. The original license terms apply.
